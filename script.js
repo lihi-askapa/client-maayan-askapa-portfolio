@@ -1,7 +1,7 @@
 // ===== Maayan Askapa – site script =====
 (() => {
   // Set this when Maayan's LinkedIn URL is known, e.g. "https://www.linkedin.com/in/maayan-askapa/"
-  const LINKEDIN_URL = "";
+  const LINKEDIN_URL = "https://www.linkedin.com/in/maayan-askapa-15287a454/";
 
   const root = document.documentElement;
   const reduceMotion = () =>
