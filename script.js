@@ -10,7 +10,7 @@
   /* ---------- language ---------- */
   const RESUME = { en: "resume/Maayan_Askapa_CV_General_EN.pdf", he: "resume/Maayan_Askapa_CV_General_HE.pdf" };
   const TITLE = {
-    en: "Maayan Askapa | Zik (Hermes 450) Systems Technician",
+    en: "Maayan Askapa | מעיין אסקפה – Zik (Hermes 450) Systems Technician",
     he: "מעיין אסקפה | טכנאית מערכות זיק (Hermes 450)",
   };
   function setLang(lang) {
