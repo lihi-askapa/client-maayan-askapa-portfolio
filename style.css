@@ -221,7 +221,11 @@ html[dir="rtl"] .runway.landed .landing-plane{animation-name:land-rtl}
   0%{left:calc(100% + 50px);transform:translateY(-120px) scaleX(-1) rotate(-8deg);opacity:1}
   70%{left:calc(50% - 85px);transform:translateY(0) scaleX(-1);opacity:1}
   100%{left:calc(50% - 85px);transform:translateY(0) scaleX(-1);opacity:1}}
-.footer{text-align:center;padding:18px;font-size:14px;color:#cfe6f3;background:#2b4a5f}
+.footer{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:18px;font-size:14px;color:#cfe6f3;background:#2b4a5f}
+.footer .dot{opacity:.5}
+.footer .credit a{display:inline-flex;align-items:center;gap:5px;color:#7fd8ff;font-weight:700;margin-inline-start:4px}
+.footer .credit a:hover{color:#fff}
+.footer .credit svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* ---- accessibility ---- */
 .a11y-btn{position:fixed;bottom:22px;inset-inline-end:22px;z-index:70;width:54px;height:54px;border-radius:50%;border:0;background:var(--sky-ink);cursor:pointer;box-shadow:0 8px 20px rgba(0,60,120,.35)}
