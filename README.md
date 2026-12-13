@@ -44,3 +44,5 @@ Static site, no build step. On Render: **New → Static Site**, connect this rep
 
 ---
 Designed and built by [Lihi Askapa](https://lihi-portfolio-site.onrender.com/) as a client project.
+
+<!-- repo: client-maayan-askapa-portfolio -->
